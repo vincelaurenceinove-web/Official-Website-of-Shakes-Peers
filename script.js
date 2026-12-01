@@ -34,10 +34,18 @@ const memories = {
       caption: "Fourth Year End Party at Gardenri Sunset Farm in Lumban Laguna",
     }
   ],
-  "2026": [ {
+  "2026": [ 
+    {
       src: "assets/2026.jpg",
       caption: "Fifth Year End Party at Palm's Beach Resort in Verdeoro Resort in Biñan Laguna",
-    }],
+    },
+        {
+      src: "assets/Shakes-Peers-2026.jpg",
+    },
+    {
+      src: "assets/Shakes-Peers-Jr-2026.jpg",
+    }
+  ],
   "2027": []
 };
 
