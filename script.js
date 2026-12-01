@@ -38,9 +38,7 @@ const memories = {
       src: "assets/2026.jpg",
       caption: "Fifth Year End Party at Palm's Beach Resort in Verdeoro Resort in Biñan Laguna",
     }],
-  "2027": [ {
-      
-    }]
+  "2027": []
 };
 
 // Replace the sample entries with real member information.
@@ -71,10 +69,33 @@ function renderGallery(year) {
   });
   yearLabel.textContent = `THE ${year} COLLECTION`;
   galleryCount.textContent = activeImages.length ? `${activeImages.length} PHOTOGRAPH${activeImages.length === 1 ? "" : "S"}` : "COLLECTION IN PROGRESS";
-  if (!activeImages.length) {
-    gallery.innerHTML = `<div class="gallery-empty"><div><strong>${year}: A chapter waiting to be filled.</strong>Add your Shakes Peers photographs to the <code>assets/photos/${year}/</code> folder, then list them in <code>script.js</code>.</div></div>`;
-    return;
+  
+if (!activeImages.length) {
+  if (year === "2027") {
+    galleryCount.textContent = "COMING SOON";
+    gallery.innerHTML = `
+      <div class="gallery-empty">
+        <div>
+          <strong>2027: Coming soon...</strong>
+          A new chapter of Shakes Peers is waiting to unfold.
+          More memories are on their way.
+        </div>
+      </div>`;
+  } else {
+    galleryCount.textContent = "COLLECTION IN PROGRESS";
+    gallery.innerHTML = `
+      <div class="gallery-empty">
+        <div>
+          <strong>${year}: A chapter waiting to be filled.</strong>
+          Add your Shakes Peers photographs to the
+          <code>assets/photos/${year}/</code> folder,
+          then list them in <code>script.js</code>.
+        </div>
+      </div>`;
   }
+  return;
+}
+
   gallery.innerHTML = activeImages.map((photo, index) => `
     <article class="gallery-card" data-index="${index}" tabindex="0" role="button" aria-label="View ${escapeHTML(photo.caption || "memory")}">
       <img src="${escapeAttr(photo.src)}" alt="${escapeAttr(photo.alt || photo.caption || "Shakes Peers memory")}" loading="lazy">
