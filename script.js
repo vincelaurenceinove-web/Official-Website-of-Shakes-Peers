@@ -4,40 +4,49 @@
   2) Add each photo's filename, caption and alt text to the matching year below.
   3) Add member portraits into assets/members/ and update the member lists.
 */
+
 const memories = {
-  "2022": [
-    {
-      src: "assets/2022.jpg",
-      caption: "This is our First Year End Party at Metroville"
-    }
-  ],
-  "2023": [
-    {
-      src: "assets/2023_Men.jpg",
-      src: "assets/2023_Women.jpg",
-      caption: "This is our Second Year End Party at Metroville"
-    }
-  ],
-  "2024": [
-   {
-      src: "assets/2024.jpg",
-      caption: "This is our Third Year End Party at Palm's Beach Resort in Lian Batangas"
-    }
-  ],
-  "2025": [
-    {
-      src: "assets/2025.jpg",
-      caption: "This is our Fourth Year End Party at Gardenri Sunset Farm in Lumban Laguna"
-    }
-  ],
-  "2026": [
-    {
-      src: "assets/2026.jpg",
-      caption: "This is our Fifth Year End Party at Verdeoro Resorrt on Biñan Laguna"
-    }
-  ]
-  "2027": []
+    "2022": [
+        {
+            src: "assets/2022.jpg",
+            caption: "This is our First Year End Party at Metroville"
+        }
+    ],
+
+    "2023": [
+        {
+            src: "assets/2023_Men.jpg",
+            caption: "Our Second Year End Party at Metroville"
+        },
+        {
+            src: "assets/2023_Women.jpg",
+            caption: "Our Second Year End Party at Metroville"
+        }
+    ],
+
+    "2024": [
+        {
+            src: "assets/2024.jpg",
+            caption: "This is our Third Year End Party at Palm's Beach Resort in Lian, Batangas"
+        }
+    ],
+
+    "2025": [
+        {
+            src: "assets/2025.jpg",
+            caption: "This is our Fourth Year End Party at Gardenri Sunset Farm in Lumban, Laguna"
+        }
+    ],
+
+    "2026": [
+        {
+            src: "assets/2026.jpg",
+            caption: "This is our Fifth Year End Party at Verdeoro Resort in Biñan, Laguna"
+        }
+    ]
+  "2026": []
 };
+
 
 // Replace the sample entries with real member information.
 // Keep group as "peers" or "jr". Use a relative image path, e.g. "assets/members/member-name.jpg".
