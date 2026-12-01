@@ -7,11 +7,34 @@
 const memories = {
   "2022": [
     // Example: { src: "assets/photos/2022/first-gathering.jpg", caption: "The beginning", alt: "Shakes Peers first gathering" }
+    {
+      src: "assets/2022.jpg",
+      caption: "First Year End Party at Metroville",
+    }
   ],
-  "2023": [],
-  "2024": [],
-  "2025": [],
-  "2026": []
+  "2023": [
+     {
+      src: "assets/2023_Men.jpg",
+      src: "assets/2023_Women.jpg",
+      caption: "Second Year End Party at Metroville",
+    }
+  ],
+  "2024": [
+    {
+      src: "assets/2024.jpg",
+      caption: "Third Year End Party at Palm's Beach Resort in Lian Batangas",
+    }
+  ],
+  "2025": [
+     {
+      src: "assets/2025.jpg",
+      caption: "Fourth Year End Party at Gardenri Sunset Farm in Lumban Laguna",
+    }
+  ],
+  "2026": [ {
+      src: "assets/2026.jpg",
+      caption: "Fifth Year End Party at Palm's Beach Resort in Verdeoro Resort in Biñan Laguna",
+    }]
 };
 
 // Replace the sample entries with real member information.
