@@ -46,10 +46,173 @@ const memories = {
 const members = {
   peers: [
     // { name: "Member Name", role: "Shakes Peers", image: "assets/members/member-name.jpg", bio: "Write a short introduction here." }
+    {
+      name: "Sally Famanila",
+      image: "assets/member-1.jpg",
+      bio: "Utak ng grupo"
+    },
+     {
+      name: "Camie Famanila",
+      image: "assets/member-2.jpg",
+      bio: "Mataray na may puso."
+    },
+    {
+      name: "Angel Nanta",
+      image: "assets/member-3.jpg",
+      bio: "Disney Princess."
+    },
+    {
+      name: "Liza Nanta",
+      image: "assets/member-4.jpg",
+      bio: "Simple at tunay."
+    },{
+      name: "Gha Broñola",
+      image: "assets/member-5.jpg",
+      bio: "Mapagmahal at maalaga."
+    },
+    {
+      name: "Jasmin Salugta",
+      image: "assets/member-6.jpg",
+      bio: "Cool at easy kausap."
+    },
+    {
+      name: "Regielyn Fajurano",
+      image: "assets/member-7.jpg",
+      bio: "Super sweet at napaka aktibo."
+    },{
+      name: "Cris Tobias",
+      image: "assets/member-8.jpg",
+      bio: "Laging antok pero game."
+    },{
+      name: "Joyce Tobias",
+      image: "assets/member-9.jpg",
+      bio: "Game na Game."
+    },
+    {
+      name: "Aj Tobias",
+      image: "assets/member-10.jpg",
+      bio: "Mabait lang pag tulog."
+    },
+    {
+      name: "Ronie Gonzales",
+      image: "assets/member-11.jpg",
+      bio: "Loverboy ng grupo."
+    },
+    {
+      name: "Cecille Gonzales",
+      image: "assets/member-12.jpg",
+      bio: "Mabilis lapitan."
+    },
+    {
+      name: "Queenie Villareal",
+      image: "assets/member-13.jpg",
+      bio: "Hot at sexy."
+    },{
+      name: "Eva Freyra",
+      image: "assets/member-14.jpg",
+      bio: "Walang hamon hindi kayang lagpasan."
+    },
+    {
+      name: "Michael Pimentel",
+      image: "assets/member-15.jpg",
+      bio: "Laging on the go."
+    },
+    {
+      name: "Jhai Pimentel",
+      image: "assets/member-16.jpg",
+      bio: "Ina ni Mikay."
+    },
+    {
+      name: "Reslie Inovejas",
+      image: "assets/member-17.jpg",
+      bio: "Matatag at disiplinado."
+    },
+    {
+      name: "Jheng Inovejas",
+      image: "assets/member-18.jpg",
+      bio: "Sweet at kind."
+    },
+    {
+      name: "Jocelyn Residuo",
+      image: "assets/member-19.jpg",
+      bio: "Paborito ng lahat."
+    },
+    {
+      name: "Toto Cris Nanta",
+      image: "assets/member-20.jpg",
+    },
+    {
+      name: "Jean Libanan",
+      image: "assets/member-21.jpg",
+    },
+    {
+      name: "Junjun Libanan",
+      image: "assets/member-22.jpg",
+    },
+    {
+      name: "Toto Freyra",
+      image: "assets/member-23.jpg",
+    },
+    {
+      name: "Anna Liza Freyra",
+      image: "assets/member-24.jpg",
+    },
   ],
   jr: [
     // { name: "Member Name", role: "Shakes Peers Jr.", image: "assets/members/jr-member-name.jpg", bio: "Write a short introduction here." }
-  ]
+    {
+      name: "Vince Inovejas",
+      image: "assets/jr-1.jpg",
+    },
+    {
+      name: "Frinze Estrella",
+      image: "assets/jr-2.jpg",
+    },
+    {
+      name: "Joshua Libanan",
+      image: "assets/jr-3.jpg",
+    },
+    {
+      name: "Angelo Nanta",
+      image: "assets/jr-4.jpg",
+    },
+    {
+      name: "Paulo Cuntapay",
+      image: "assets/jr-5.jpg",
+    },
+    {
+      name: "Tyler Pimentel",
+      image: "assets/jr-6.jpg",
+    },
+    {
+      name: "Joatham Calix Tobias",
+      image: "assets/jr-7.jpg",
+    },
+    {
+      name: "Lucas Gabriel Freyra",
+      image: "assets/jr-8.jpg",
+    },
+    {
+      name: "Sofia Miranda",
+      image: "assets/jr-9.jpg",
+    },
+    {
+      name: "Quilie Ann Cuntapay",
+      image: "assets/jr-10.jpg",
+    },
+    {
+      name: "Maddison Skyler Pimentel",
+      image: "assets/jr-11.jpg",
+    },
+    {
+      name: "Michaella Quartler Pimentel",
+      image: "assets/jr-12.jpg",
+    },
+    {
+      name: "Crisha Joy Tobias",
+      image: "assets/jr-13.jpg",
+    },
+  ],
 };
 
 const gallery = document.getElementById("gallery-grid");
