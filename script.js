@@ -13,12 +13,15 @@ const memories = {
     }
   ],
   "2023": [
-     {
-      src: "assets/2023_Men.jpg",
-      src: "assets/2023_Women.jpg",
-      caption: "Second Year End Party at Metroville",
-    }
-  ],
+  {
+    src: "assets/2023_Men.jpg",
+    caption: "Second Year End Party - Men"
+  },
+  {
+    src: "assets/2023_Women.jpg",
+    caption: "Second Year End Party - Women"
+  }
+],
   "2024": [
     {
       src: "assets/2024.jpg",
