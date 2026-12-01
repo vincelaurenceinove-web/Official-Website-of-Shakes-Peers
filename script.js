@@ -143,11 +143,11 @@ const members = {
     },
     {
       name: "Jean Libanan",
-      image: "assets/member-21.jpg",
+      image: "assets/member-21.jpeg",
     },
     {
       name: "Junjun Libanan",
-      image: "assets/member-22.jpg",
+      image: "assets/member-22.jpeg",
     },
     {
       name: "Toto Freyra",
@@ -198,7 +198,7 @@ const members = {
     },
     {
       name: "Quilie Ann Cuntapay",
-      image: "assets/jr-10.jpg",
+      image: "assets/jr-10.png",
     },
     {
       name: "Maddison Skyler Pimentel",
