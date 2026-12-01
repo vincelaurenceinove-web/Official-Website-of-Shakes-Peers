@@ -37,6 +37,9 @@ const memories = {
   "2026": [ {
       src: "assets/2026.jpg",
       caption: "Fifth Year End Party at Palm's Beach Resort in Verdeoro Resort in Biñan Laguna",
+    }],
+  "2027": [ {
+      
     }]
 };
 
