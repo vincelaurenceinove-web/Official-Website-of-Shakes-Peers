@@ -87,11 +87,14 @@ const members = {
       name: "Regielyn Fajurano",
       image: "assets/member-7.jpg",
       bio: "Super sweet at napaka aktibo."
-    },{
+    },
+    {
       name: "Cris Tobias",
       image: "assets/member-8.jpg",
-      bio: "Laging antok pero game."
-    },{
+      bio: "Laging antok pero game.",
+      awards: ["2023 Star of the Night (Men)"]
+    },
+    {
       name: "Joyce Tobias",
       image: "assets/member-9.jpg",
       bio: "Game na Game."
@@ -99,7 +102,8 @@ const members = {
     {
       name: "Aj Tobias",
       image: "assets/member-10.jpg",
-      bio: "Mabait lang pag tulog."
+      bio: "Mabait lang pag tulog.",
+      awards: ["2024 Naughty King", "2026 Masquerade King"]
     },
     {
       name: "Ronie Gonzales",
@@ -109,7 +113,8 @@ const members = {
     {
       name: "Cecille Gonzales",
       image: "assets/member-12.jpg",
-      bio: "Mabilis lapitan."
+      bio: "Mabilis lapitan.",
+      awards: ["2024 Naughty Queen", "2026 Masquerade Queen"]
     },
     {
       name: "Queenie Villareal",
@@ -295,8 +300,10 @@ function renderMembers(group) {
     <article class="member-card" data-index="${index}" tabindex="0" role="button" aria-label="View ${escapeAttr(member.name)} profile">
       <div class="member-photo">${member.image ? `<img src="${escapeAttr(member.image)}" alt="${escapeAttr(member.name)}" loading="lazy">` : `<div class="photo-placeholder">${escapeHTML(initials(member.name))}</div>`}</div>
     </article>`).join("");
+  ${member.awards ? `<span class="award-badge" aria-hidden="true">🏆</span>` : ""}
   grid.querySelectorAll(".member-card").forEach(card => {
     const open = () => openProfile(list[Number(card.dataset.index)]);
+    ${(member.awards || []).map(award => `<p class="gold">🏆 ${escapeHTML(award)}</p>`).join("")}
     card.addEventListener("click", open);
     card.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); open(); } });
   });
