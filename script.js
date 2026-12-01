@@ -12,7 +12,7 @@ const memories = {
       caption: "First Year End Party at Metroville",
     }
   ],
-  "2023": [
+"2023": [
   {
     src: "assets/2023_Men.jpg",
     caption: "Second Year End Party - Men"
