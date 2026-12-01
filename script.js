@@ -7,35 +7,36 @@
 const memories = {
   "2022": [
     {
-      src: "assets/photos/2022.jpg",
+      src: "assets/2022.jpg",
       caption: "This is our First Year End Party at Metroville"
     }
   ],
   "2023": [
     {
-      src: "assets/photos/2023_Men.jpg",
-      src: "assets/photos/2023_Women.jpg",
+      src: "assets/2023_Men.jpg",
+      src: "assets/2023_Women.jpg",
       caption: "This is our Second Year End Party at Metroville"
     }
   ],
   "2024": [
    {
-      src: "assets/photos/2024.jpg",
+      src: "assets/2024.jpg",
       caption: "This is our Third Year End Party at Palm's Beach Resort in Lian Batangas"
     }
   ],
   "2025": [
     {
-      src: "assets/photos/2025.jpg",
+      src: "assets/2025.jpg",
       caption: "This is our Fourth Year End Party at Gardenri Sunset Farm in Lumban Laguna"
     }
   ],
   "2026": [
     {
-      src: "assets/photos/2026.jpg",
+      src: "assets/2026.jpg",
       caption: "This is our Fifth Year End Party at Verdeoro Resorrt on Biñan Laguna"
     }
   ]
+  "2027": []
 };
 
 // Replace the sample entries with real member information.
