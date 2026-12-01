@@ -6,7 +6,10 @@
 */
 const memories = {
   "2022": [
-    // Example: { src: "assets/photos/2022/first-gathering.jpg", caption: "The beginning", alt: "Shakes Peers first gathering" }
+    {
+      src: "2022.jpg",
+      caption: "This is our first Year End Party"
+    }
   ],
   "2023": [],
   "2024": [],
