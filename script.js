@@ -34,7 +34,7 @@ const memories = {
       caption: "Fourth Year End Party at Gardenri Sunset Farm in Lumban Laguna",
     },
     {
-      src: "assets/SB-2025.jpg",
+      src: "assets/SB-2025.jpeg",
     },
     {
       src: "assets/Tug-of-War-2025.jpg",
