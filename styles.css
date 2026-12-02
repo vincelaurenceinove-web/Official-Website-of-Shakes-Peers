@@ -17,3 +17,6 @@
 
 .member-card{position:relative}
 .award-badge{position:absolute;top:8px;right:8px;width:32px;height:32px;display:grid;place-items:center;background:#0b0b0bcc;border:1px solid #c9a85d;border-radius:50%;font-size:15px}
+
+.year-theme{margin:0 0 22px;color:#a39d91;font-size:13px;max-width:620px}
+.year-theme strong{display:block;color:#c9a85d;font:500 28px "Cormorant Garamond",serif;margin-bottom:2px}
