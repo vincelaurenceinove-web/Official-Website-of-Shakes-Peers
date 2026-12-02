@@ -257,6 +257,8 @@ function renderGallery(year) {
     btn.setAttribute("aria-selected", String(selected));
   });
   yearLabel.textContent = `THE ${year} COLLECTION`;
+  const info = yearThemes[year];
+document.getElementById("gallery-theme").innerHTML = info ? `<strong>${escapeHTML(info.theme)}</strong>${escapeHTML(info.description || "")}` : "";
   galleryCount.textContent = activeImages.length ? `${activeImages.length} PHOTOGRAPH${activeImages.length === 1 ? "" : "S"}` : "COLLECTION IN PROGRESS";
   
 if (!activeImages.length) {
