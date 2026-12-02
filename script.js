@@ -304,9 +304,9 @@ function renderMembers(group) {
   }
   grid.innerHTML = list.map((member, index) => `
     <article class="member-card" data-index="${index}" tabindex="0" role="button" aria-label="View ${escapeAttr(member.name)} profile">
-      <div class="member-photo">${member.image ? `<img src="${escapeAttr(member.image)}" alt="${escapeAttr(member.name)}" loading="lazy">` : `<div class="photo-placeholder">${escapeHTML(initials(member.name))}</div>`}</div>
+            <div class="member-photo">...</div>
+      ${member.awards ? `<span class="award-badge" aria-hidden="true">🏆</span>` : ""}
     </article>`).join("");
-  ${member.awards ? `<span class="award-badge" aria-hidden="true">🏆</span>` : ""}
   grid.querySelectorAll(".member-card").forEach(card => {
     const open = () => openProfile(list[Number(card.dataset.index)]);
     card.addEventListener("click", open);
