@@ -32,6 +32,9 @@ const memories = {
     },
     {
       src: "assets/Men-2024.jpg",
+    },
+    {
+      src: "assets/2024.jpg",
       caption: "Third Year End Party at Palm's Beach Resort in Lian Batangas",
     }
   ],
