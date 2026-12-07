@@ -20,3 +20,48 @@
 
 .year-theme{margin:0 0 22px;color:#a39d91;font-size:13px;max-width:620px}
 .year-theme strong{display:block;color:#c9a85d;font:500 28px "Cormorant Garamond",serif;margin-bottom:2px}
+/* 2027 YEAR END PARTY ANNOUNCEMENT */
+
+.event-announcement {
+    width: 100%;
+    text-align: center;
+}
+
+.event-announcement strong {
+    display: block;
+    color: #c9a44c;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 38px;
+    font-weight: 400;
+    margin-bottom: 10px;
+}
+
+.event-announcement h2 {
+    color: #f5f0e6;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 36px;
+    font-weight: 400;
+    margin: 10px 0;
+}
+
+.event-announcement p {
+    color: #aaa49a;
+    font-size: 16px;
+}
+
+.event-button {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 15px 28px;
+    border: 1px solid #c9a44c;
+    color: #c9a44c;
+    text-decoration: none;
+    font-size: 11px;
+    letter-spacing: 2px;
+    transition: 0.3s;
+}
+
+.event-button:hover {
+    background: #c9a44c;
+    color: #0b0b0b;
+}
