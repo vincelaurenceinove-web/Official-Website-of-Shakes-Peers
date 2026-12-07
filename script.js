@@ -244,10 +244,10 @@ const members = {
   ],
 };
 const yearThemes = {
-  "2022": { theme: "The theme of the 2022 Year End  Party is", description: "Shining Shimmering." },
-  "2023": { theme: "The theme of the 2023 Year End Party is", description: "Night Gala." },
-  "2024": { theme: "The theme of the 2024 Year End Party is", description: "Naughty Christmas." },
-  "2025": { theme: "The theme of the 2025 Year End Party is", description: "Haciendero & Haciendera." },
+  "2022": { theme: "The theme of the 2022 Year End  Party is Shining Shimmering"},
+  "2023": { theme: "The theme of the 2023 Year End Party is Night Gala"},
+  "2024": { theme: "The theme of the 2024 Year End Party is Naughty Christmas"}, 
+  "2025": { theme: "The theme of the 2025 Year End Party is The Grand Hacienda"},
   "2026": { theme: "Masquerade Ball", description: "A Masquerade Affair: our fifth Year End Night Gala, celebrating five years of friendship." },
   "2027": { theme: "Coming soon", description: "A new chapter is waiting to unfold." }
 };
