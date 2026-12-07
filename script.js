@@ -283,47 +283,24 @@ if (!activeImages.length) {
 
           <strong>2027: A New Chapter</strong>
 
-          <h2 style="
-            font-family: 'Cormorant Garamond', serif;
-            font-size: 36px;
-            font-weight: 400;
-            color: #f5f0e6;
-            margin: 10px 0;
-          ">
-            Year End Party
-          </h2>
+          <h2>Year End Party</h2>
 
           <p>
             An evening of celebration, friendship,
             and unforgettable memories.
           </p>
 
-          <p style="
-            color: #c9a44c;
-            letter-spacing: 3px;
-            font-size: 11px;
-            margin-top: 25px;
-          ">
+          <p class="event-date">
             NOVEMBER 2027
           </p>
 
-          <a href="2027-year-end-party.html"
-             style="
-               display: inline-block;
-               margin-top: 20px;
-               padding: 15px 28px;
-               border: 1px solid #c9a44c;
-               color: #c9a44c;
-               text-decoration: none;
-               font-size: 11px;
-               letter-spacing: 2px;
-               transition: 0.3s;
-             ">
+          <a href="2027-year-end-party.html" class="event-button">
             EXPLORE THE 2027 EVENT ↗
           </a>
 
         </div>
       </div>`;
+}
 }
   } else {
     galleryCount.textContent = "COLLECTION IN PROGRESS";
