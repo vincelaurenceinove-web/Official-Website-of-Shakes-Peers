@@ -301,7 +301,6 @@ if (!activeImages.length) {
         </div>
       </div>`;
 }
-}
   } else {
     galleryCount.textContent = "COLLECTION IN PROGRESS";
     gallery.innerHTML = `
