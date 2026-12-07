@@ -274,16 +274,57 @@ document.getElementById("gallery-theme").innerHTML = info ? `<strong>${escapeHTM
   galleryCount.textContent = activeImages.length ? `${activeImages.length} PHOTOGRAPH${activeImages.length === 1 ? "" : "S"}` : "COLLECTION IN PROGRESS";
   
 if (!activeImages.length) {
-  if (year === "2027") {
-    galleryCount.textContent = "COMING SOON";
+ if (year === "2027") {
+    galleryCount.textContent = "UPCOMING EVENT";
+
     gallery.innerHTML = `
       <div class="gallery-empty">
-        <div>
-          <strong>2027: Coming soon...</strong>
-          A new chapter of Shakes Peers is waiting to unfold.
-          More memories are on their way.
+        <div class="event-announcement">
+
+          <strong>2027: A New Chapter</strong>
+
+          <h2 style="
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 36px;
+            font-weight: 400;
+            color: #f5f0e6;
+            margin: 10px 0;
+          ">
+            Year End Party
+          </h2>
+
+          <p>
+            An evening of celebration, friendship,
+            and unforgettable memories.
+          </p>
+
+          <p style="
+            color: #c9a44c;
+            letter-spacing: 3px;
+            font-size: 11px;
+            margin-top: 25px;
+          ">
+            NOVEMBER 2027
+          </p>
+
+          <a href="2027-year-end-party.html"
+             style="
+               display: inline-block;
+               margin-top: 20px;
+               padding: 15px 28px;
+               border: 1px solid #c9a44c;
+               color: #c9a44c;
+               text-decoration: none;
+               font-size: 11px;
+               letter-spacing: 2px;
+               transition: 0.3s;
+             ">
+            EXPLORE THE 2027 EVENT ↗
+          </a>
+
         </div>
       </div>`;
+}
   } else {
     galleryCount.textContent = "COLLECTION IN PROGRESS";
     gallery.innerHTML = `
