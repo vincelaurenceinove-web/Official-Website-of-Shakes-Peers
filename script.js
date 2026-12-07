@@ -275,29 +275,13 @@ document.getElementById("gallery-theme").innerHTML = info ? `<strong>${escapeHTM
   
 if (!activeImages.length) {
  if (year === "2027") {
-    galleryCount.textContent = "UPCOMING EVENT";
-
+    galleryCount.textContent = "COMING SOON";
     gallery.innerHTML = `
       <div class="gallery-empty">
-        <div class="event-announcement">
-
-          <strong>2027: A New Chapter</strong>
-
-          <h2>Year End Party</h2>
-
-          <p>
-            An evening of celebration, friendship,
-            and unforgettable memories.
-          </p>
-
-          <p class="event-date">
-            NOVEMBER 2027
-          </p>
-
-          <a href="2027-year-end-party.html" class="event-button">
-            EXPLORE THE 2027 EVENT ↗
-          </a>
-
+        <div>
+          <strong>2027: Coming soon...</strong>
+          A new chapter of Shakes Peers is waiting to unfold.
+          More memories are on their way.
         </div>
       </div>`;
 }
