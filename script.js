@@ -192,10 +192,12 @@ const members = {
     {
       name: "Vince Inovejas",
       image: "assets/jr-1.jpg",
+      bio: "Junior Shakes Peers President"
     },
     {
       name: "Frinze Estrella",
       image: "assets/jr-2.jpg",
+      bio: "Junior Shakes Peers Vice President"
     },
     {
       name: "Joshua Libanan",
