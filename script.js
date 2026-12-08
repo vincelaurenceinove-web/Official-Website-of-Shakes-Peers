@@ -284,7 +284,6 @@ if (!activeImages.length) {
           More memories are on their way.
         </div>
       </div>`;
-}
   } else {
     galleryCount.textContent = "COLLECTION IN PROGRESS";
     gallery.innerHTML = `
