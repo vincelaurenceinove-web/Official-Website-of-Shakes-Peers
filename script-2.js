@@ -282,6 +282,8 @@ if (!activeImages.length) {
           <strong>2027: Coming soon...</strong>
           A new chapter of Shakes Peers is waiting to unfold.
           More memories are on their way.
+          <br><br>
+          <a href="https://vincelaurenceinove-web.github.io/Shakes-Peers-2027/" target="_blank" rel="noopener" style="display:inline-block;padding:12px 24px;border:1px solid #c9a961;color:#c9a961;text-decoration:none;letter-spacing:2px">VIEW THE 2027 YEAR END PARTY ↗</a>
         </div>
       </div>`;
   } else {
