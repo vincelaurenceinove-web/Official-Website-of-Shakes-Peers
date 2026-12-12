@@ -81,9 +81,11 @@ const memories = {
     },
     {
       src: "assets/Shakes-Peers-2026.jpg",
+      caption: "Shakes Peers",
     },
     {
       src: "assets/Shakes-Peers-Jr-2026.jpg",
+      caption: "Junior Shakes Peers",
     }
   ],
   "2027": []
