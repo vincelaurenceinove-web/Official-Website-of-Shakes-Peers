@@ -65,3 +65,10 @@
     background: #c9a44c;
     color: #0b0b0b;
 }
+
+ Scrollable year timeline */
+.year-tabs{overflow-x:auto;overflow-y:hidden;flex-wrap:nowrap;scroll-snap-type:x proximity;scrollbar-width:none;-ms-overflow-style:none;-webkit-overflow-scrolling:touch;cursor:grab;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 24px,#000 calc(100% - 24px),transparent 100%);mask-image:linear-gradient(90deg,transparent 0,#000 24px,#000 calc(100% - 24px),transparent 100%)}
+.year-tabs::-webkit-scrollbar{display:none}
+.year-tabs.dragging{cursor:grabbing;scroll-snap-type:none}
+.year-tab{flex:0 0 auto;scroll-snap-align:center;user-select:none}
+.year-tab:first-child{padding-left:22px}
