@@ -55,7 +55,31 @@ const memories = {
       src: "assets/2026.jpg",
       caption: "Fifth Year End Party at Verdeoro Resort in Biñan Laguna",
     },
-        {
+     {
+      src: "assets/Mafia_queens.jpg",
+      caption: "Mafia Queens",
+    },
+    {
+      src: "assets/Blackwood_family.jpg",
+      caption: "Blackwood Family",
+    },
+    {
+      src: "assets/Smith_family.jpg",
+      caption: "Smith Family",
+    },
+     {
+      src: "assets/Whitmore_family.jpg",
+      caption: "Whitmore Family",
+    },
+    {
+      src: "assets/Sterling_family.jpg",
+      caption: "Sterling Family",
+    },
+    {
+      src: "assets/Moretti_family.jpg",
+      caption: "Moretti Family",
+    },
+    {
       src: "assets/Shakes-Peers-2026.jpg",
     },
     {
