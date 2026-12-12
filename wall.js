@@ -3,17 +3,11 @@ import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.2/fireba
 import { getFirestore, collection, addDoc, query, orderBy, limit, onSnapshot, serverTimestamp }
   from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
 
-// For Firebase JS SDK v7.20.0 and later, measurementId is optional
 const firebaseConfig = {
   apiKey: "AIzaSyDLBAFXx51KenvbBQ2JDY05lr-BCl1t-N8",
   authDomain: "note-wall-db16e.firebaseapp.com",
-  databaseURL: "https://note-wall-db16e-default-rtdb.asia-southeast1.firebasedatabase.app",
   projectId: "note-wall-db16e",
-  storageBucket: "note-wall-db16e.firebasestorage.app",
-  messagingSenderId: "433912841912",
-  appId: "1:433912841912:web:cb208271e49af9b29b964d",
-  measurementId: "G-DG6CG4ZC0B"
-};
+  appId: "1:433912841912:web:cb208271e49af9b29b964d"
 };
 
 const MAX_NAME = 40, MAX_MSG = 200, COOLDOWN_MS = 60000;
