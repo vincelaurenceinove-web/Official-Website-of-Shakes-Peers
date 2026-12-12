@@ -442,3 +442,34 @@ nav.querySelectorAll("a").forEach(link => link.addEventListener("click", () => {
 document.getElementById("current-year").textContent = new Date().getFullYear();
 renderGallery("2022");
 renderMembers("peers");
+
+/ Scrollable year timeline: mouse wheel, drag, and swipe; keeps the active year in view.
+(function () {
+  const strip = document.querySelector(".year-tabs");
+  if (!strip) return;
+  strip.addEventListener("wheel", e => {
+    if (strip.scrollWidth <= strip.clientWidth) return;
+    const delta = Math.abs(e.deltaY) > Math.abs(e.deltaX) ? e.deltaY : e.deltaX;
+    const atStart = strip.scrollLeft <= 0 && delta < 0;
+    const atEnd = strip.scrollLeft + strip.clientWidth >= strip.scrollWidth - 1 && delta > 0;
+    if (atStart || atEnd) return;
+    e.preventDefault();
+    strip.scrollLeft += delta;
+  }, { passive: false });
+  let down = false, startX = 0, startLeft = 0, moved = false;
+  strip.addEventListener("pointerdown", e => {
+    if (e.pointerType !== "mouse") return;
+    down = true; moved = false; startX = e.clientX; startLeft = strip.scrollLeft;
+  });
+  window.addEventListener("pointermove", e => {
+    if (!down) return;
+    const dx = e.clientX - startX;
+    if (Math.abs(dx) > 5) { moved = true; strip.classList.add("dragging"); }
+    if (moved) strip.scrollLeft = startLeft - dx;
+  });
+  window.addEventListener("pointerup", () => { down = false; setTimeout(() => strip.classList.remove("dragging"), 0); });
+  strip.addEventListener("click", e => { if (moved) { e.stopPropagation(); e.preventDefault(); moved = false; } }, true);
+  strip.querySelectorAll(".year-tab").forEach(tab => tab.addEventListener("click", () => {
+    tab.scrollIntoView({ behavior: "smooth", inline: "center", block: "nearest" });
+  }));
+})();
