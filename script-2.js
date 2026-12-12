@@ -56,7 +56,7 @@ const memories = {
       caption: "Fifth Year End Party at Verdeoro Resort in Biñan Laguna",
     },
      {
-      src: "assets/Mafia_queens.jpg",
+      src: "assets/Mafia_queens.png",
       caption: "Mafia Queens",
     },
     {
