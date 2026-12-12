@@ -72,3 +72,12 @@
 .year-tabs.dragging{cursor:grabbing;scroll-snap-type:none}
 .year-tab{flex:0 0 auto;scroll-snap-align:center;user-select:none}
 .year-tab:first-child{padding-left:22px}
+
+/* Wall scrolls inside its board on phones and tablets */
+.wall-scroll-hint{display:none;margin-top:10px;text-align:center;font-size:9px;letter-spacing:2px;color:#777064}
+@media(max-width:900px){
+.wall-board{max-height:560px;overflow-y:auto;-webkit-overflow-scrolling:touch;scrollbar-width:thin;scrollbar-color:#c9a85d #15130f;padding-top:30px}
+.wall-board::-webkit-scrollbar{width:6px}
+.wall-board::-webkit-scrollbar-thumb{background:#c9a85d;border-radius:3px}
+.wall-scroll-hint{display:block}
+}
