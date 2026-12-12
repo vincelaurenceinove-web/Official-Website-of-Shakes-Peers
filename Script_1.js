@@ -15,11 +15,11 @@ const memories = {
 "2023": [
   {
     src: "assets/2023_Men.jpg",
-    caption: "Second Year End Party - Men"
+    caption: "Gentlemen of Shakes Peers"
   },
   {
     src: "assets/2023_Women.jpg",
-    caption: "Second Year End Party - Women"
+    caption: "Ladies of Shakes Peers"
   }
 ],
   "2024": [
@@ -28,10 +28,11 @@ const memories = {
     },
     {
       src: "assets/Ladies-2024.jpg",
-      caption: "Third Year End Party at Palm's Beach Resort in Lian Batangas",
+      caption: "Ladies of Shakes Peers",
     },
     {
       src: "assets/Men-2024.jpg",
+      caption: "Gentlemen of Shakes Peers",
     },
     {
       src: "assets/2024.jpg",
@@ -54,6 +55,22 @@ const memories = {
     {
       src: "assets/pimentel.png",
       caption: "Pimentel Family",
+    },
+     {
+      src: "assets/Tobias Family.jpg",
+      caption: "Tobias Family",
+    },
+     {
+      src: "assets/Lyn_and_Eva.jpg",
+      caption: "Lyn & Eva",
+    },
+     {
+      src: "assets/Single Ladies.jpg",
+      caption: "Single Ladies",
+    },
+     {
+      src: "assets/Gonzales Family.jpg",
+      caption: "Gonzales Family",
     },
     {
       src: "assets/Tug-of-War-2025.jpg",
