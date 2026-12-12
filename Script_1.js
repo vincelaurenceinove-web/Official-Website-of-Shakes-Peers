@@ -49,7 +49,11 @@ const memories = {
     },
     {
       src: "assets/inovejas.png",
-      caption: "Starbucks Sta. Cruz, Laguna",
+      caption: "Inovejas Family",
+    },
+    {
+      src: "assets/pimentel.png",
+      caption: "Pimentel Family",
     },
     {
       src: "assets/Tug-of-War-2025.jpg",
