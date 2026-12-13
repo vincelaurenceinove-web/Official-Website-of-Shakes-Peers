@@ -1,25 +1,14 @@
-// Import the functions you need from the SDKs you need
-import { initializeApp } from "firebase/app";
-import { getAnalytics } from "firebase/analytics";
-// TODO: Add SDKs for Firebase products that you want to use
-// https://firebase.google.com/docs/web/setup#available-libraries
+// Shakes Peers - Notes of Gratitude wall (Firebase Firestore)
+import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
+import { getFirestore, collection, addDoc, query, orderBy, limit, onSnapshot, serverTimestamp }
+  from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
 
-// Your web app's Firebase configuration
-// For Firebase JS SDK v7.20.0 and later, measurementId is optional
 const firebaseConfig = {
   apiKey: "AIzaSyDLBAFXx51KenvbBQ2JDY05lr-BCl1t-N8",
   authDomain: "note-wall-db16e.firebaseapp.com",
-  databaseURL: "https://note-wall-db16e-default-rtdb.asia-southeast1.firebasedatabase.app",
   projectId: "note-wall-db16e",
-  storageBucket: "note-wall-db16e.firebasestorage.app",
-  messagingSenderId: "433912841912",
-  appId: "1:433912841912:web:998fee872887669e9b964d",
-  measurementId: "G-2CMF9SWJVY"
+  appId: "1:433912841912:web:998fee872887669e9b964d"
 };
-
-// Initialize Firebase
-const app = initializeApp(firebaseConfig);
-const analytics = getAnalytics(app);
 
 const MAX_NAME = 40, MAX_MSG = 200, COOLDOWN_MS = 60000;
 const COLORS = ["y", "p", "g", "b", "o"];
