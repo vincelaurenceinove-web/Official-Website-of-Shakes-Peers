@@ -10,7 +10,7 @@ const firebaseConfig = {
   appId: "1:433912841912:web:998fee872887669e9b964d"
 };
 
-const MAX_NAME = 40, MAX_MSG = 200, COOLDOWN_MS = 60000;
+const MAX_NAME = 40, MAX_MSG = 500, COOLDOWN_MS = 0;
 const COLORS = ["y", "p", "g", "b", "o"];
 const board = document.getElementById("wall-board");
 const form = document.getElementById("wall-form");
