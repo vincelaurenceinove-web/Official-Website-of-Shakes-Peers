@@ -27,7 +27,7 @@ const memories = {
       src: "assets/Palm-2024.jpg",
     },
     {
-      src: "assets/Shakes_peers_sunset.png",
+      src: "assets/Shakes_peers_sunset.jpeg",
       caption: "Shakes Peers in Sunset",
     },
     {
