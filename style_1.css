@@ -120,3 +120,26 @@
 .wall-date{display:block;margin-top:-10px;font:500 11px "DM Sans",sans-serif;letter-spacing:.5px;color:#4a3e22b3}
 .wall-date:empty{display:none}
 .wall-note-open .wall-date{font-size:13px}
+
+
+/* Facebook Header Icon */
+.nav-facebook {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #d6b477;
+  text-decoration: none;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.nav-facebook:hover {
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+
+.nav-facebook svg {
+  display: block;
+  width: 19px;
+  height: 19px;
+}
+
