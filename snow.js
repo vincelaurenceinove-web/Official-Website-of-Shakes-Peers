@@ -80,9 +80,9 @@
   }
   function start() {
     if (running || reduceMotion) return;
-    canvas.style.display = "block"; running = true; last = performance.now(); requestAnimationFrame(frame);
+    canvas.style.display = "block"; document.documentElement.classList.add("snow-on"); running = true; last = performance.now(); requestAnimationFrame(frame);
   }
-  function stop() { running = false; ctx.clearRect(0, 0, w, h); canvas.style.display = "none"; }
+  function stop() { running = false; ctx.clearRect(0, 0, w, h); canvas.style.display = "none"; document.documentElement.classList.remove("snow-on"); }
 
   var timer;
   window.addEventListener("resize", function () { clearTimeout(timer); timer = setTimeout(resize, 150); });
