@@ -100,3 +100,10 @@
 .wall-hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
 @media(max-width:900px){.wall-board{grid-template-columns:repeat(2,1fr);padding:34px 20px 40px;gap:30px 18px}.wall-form{grid-template-columns:1fr}.wall-note{font-size:19px}}
 @media(max-width:480px){.wall-board{grid-template-columns:1fr}}
+
+/* Edit and delete your own note */
+.wall-actions{display:flex;gap:16px;margin-top:2px}
+.wall-actions button{background:none;border:0;padding:2px 0;font:700 10px "DM Sans",sans-serif;letter-spacing:1.5px;text-transform:uppercase;color:#4a3e22;cursor:pointer;border-bottom:1px solid #4a3e2288}
+.wall-actions button:hover{color:#000;border-bottom-color:#000}
+.wall-edit{width:100%;min-height:96px;background:#ffffff66;border:1px dashed #4a3e22;color:#2b2416;font:inherit;padding:8px;resize:vertical}
+.wall-edit:focus{outline:2px solid #4a3e22}
