@@ -155,3 +155,32 @@ html.snow-on footer{background:rgba(5,5,5,.55)}
 #snow-toggle:hover,#snow-toggle:focus-visible{background:#c9a85d;color:#111}
 #snow-toggle.off{opacity:.55}
 @media(max-width:560px){#snow-toggle{right:10px;bottom:10px;width:38px;height:38px}}
+
+/* Scrollable Notes of Gratitude Board */
+.wall-board {
+  max-height: 650px;
+  overflow-y: auto;
+  overflow-x: hidden;
+  padding: 18px;
+  scroll-behavior: smooth;
+  overscroll-behavior: contain;
+}
+
+/* Custom scrollbar */
+.wall-board::-webkit-scrollbar {
+  width: 7px;
+}
+
+.wall-board::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 10px;
+}
+
+.wall-board::-webkit-scrollbar-thumb {
+  background: #b99a62;
+  border-radius: 10px;
+}
+
+.wall-board::-webkit-scrollbar-thumb:hover {
+  background: #d2b477;
+}
