@@ -114,3 +114,9 @@
 .c-r{background:#e5a0c0}.c-m{background:#a8dcd1}.c-l{background:#cdb8e8}.c-c{background:#f1eee7}
 .wall-colors-label em{font-style:normal;color:#f5f1e8;letter-spacing:1.8px}
 .wall-dots{flex-wrap:wrap}
+
+/* Posted date on each note */
+.wall-note p{flex:1 1 auto}
+.wall-date{display:block;margin-top:-10px;font:500 11px "DM Sans",sans-serif;letter-spacing:.5px;color:#4a3e22b3}
+.wall-date:empty{display:none}
+.wall-note-open .wall-date{font-size:13px}
