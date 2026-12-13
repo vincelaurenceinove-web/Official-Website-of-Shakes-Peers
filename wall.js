@@ -39,7 +39,7 @@ function init() {
   const db = getFirestore(initializeApp(firebaseConfig));
   const notes = collection(db, "notes");
   onSnapshot(query(notes, orderBy("createdAt", "desc"), limit(80)),
-    snap => render(snap.docs.map(d => ({ id: d.id, ...d.data() }))),
+        snap => render(snap.docs.map(d => ({ id: d.id, ...d.data({ serverTimestamps: "estimate" }) }))),
     () => showEmpty("The wall could not be loaded right now. Please try again later."));
 
   form.addEventListener("submit", async e => {
@@ -72,7 +72,7 @@ function render(list) {
     card.tabIndex = 0;
     const p = document.createElement("p"); p.textContent = n.message || "";
     const b = document.createElement("b"); b.textContent = `— ${n.name || "A Peer"}`;
-    card.append(p, b);
+     card.append(p, b, dateEl(n));
         card.addEventListener("click", () => openNote(n, card));
     card.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); openNote(n, card); } });
     return card;
@@ -90,7 +90,7 @@ function openNote(n, opener) {
   const b = document.createElement("b"); b.textContent = `— ${n.name || "A Peer"}`;
   const x = document.createElement("button");
   x.type = "button"; x.className = "wall-close"; x.setAttribute("aria-label", "Close"); x.textContent = "×";
-  note.append(x, p, b);
+    note.append(x, p, b, dateEl(n));
   overlay.append(note);
   document.body.append(overlay);
   document.body.style.overflow = "hidden";
@@ -105,6 +105,16 @@ function openNote(n, opener) {
   overlay.addEventListener("click", e => { if (e.target === overlay) close(); });
   x.addEventListener("click", close);
   x.focus();
+}
+function dateEl(n) {
+  const t = document.createElement("time");
+  t.className = "wall-date";
+  const d = n.createdAt && typeof n.createdAt.toDate === "function" ? n.createdAt.toDate() : null;
+  if (d) {
+    t.dateTime = d.toISOString();
+    t.textContent = d.toLocaleDateString("en-PH", { month: "short", day: "numeric", year: "numeric" });
+  }
+  return t;
 }
 function showEmpty(text) {
   const d = document.createElement("div"); d.className = "wall-empty"; d.textContent = text; board.replaceChildren(d);
