@@ -109,3 +109,8 @@
 .wall-close:hover{color:#000}
 @keyframes wallFade{from{opacity:0}to{opacity:1}}
 @media(max-width:480px){.wall-note-open,.wall-note-open:hover{font-size:25px;padding:40px 24px 24px}}
+
+/* More note colors and the color name label */
+.c-r{background:#e5a0c0}.c-m{background:#a8dcd1}.c-l{background:#cdb8e8}.c-c{background:#f1eee7}
+.wall-colors-label em{font-style:normal;color:#f5f1e8;letter-spacing:1.8px}
+.wall-dots{flex-wrap:wrap}
