@@ -72,10 +72,38 @@ function render(list) {
     const p = document.createElement("p"); p.textContent = n.message || "";
     const b = document.createElement("b"); b.textContent = `— ${n.name || "A Peer"}`;
     card.append(p, b);
-    card.addEventListener("click", () => card.classList.toggle("expanded"));
-    card.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); card.classList.toggle("expanded"); } });
+        card.addEventListener("click", () => openNote(n, card));
+    card.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); openNote(n, card); } });
     return card;
   }));
+}
+function openNote(n, opener) {
+  const overlay = document.createElement("div");
+  overlay.className = "wall-overlay";
+  overlay.setAttribute("role", "dialog");
+  overlay.setAttribute("aria-modal", "true");
+  overlay.setAttribute("aria-label", "Note from " + (n.name || "A Peer"));
+  const note = document.createElement("article");
+  note.className = `wall-note wall-note-open c-${COLORS.includes(n.color) ? n.color : "y"}`;
+  const p = document.createElement("p"); p.textContent = n.message || "";
+  const b = document.createElement("b"); b.textContent = `— ${n.name || "A Peer"}`;
+  const x = document.createElement("button");
+  x.type = "button"; x.className = "wall-close"; x.setAttribute("aria-label", "Close"); x.textContent = "×";
+  note.append(x, p, b);
+  overlay.append(note);
+  document.body.append(overlay);
+  document.body.style.overflow = "hidden";
+  const close = () => {
+    overlay.remove();
+    document.body.style.overflow = "";
+    document.removeEventListener("keydown", onKey);
+    if (opener) opener.focus();
+  };
+  const onKey = e => { if (e.key === "Escape") close(); };
+  document.addEventListener("keydown", onKey);
+  overlay.addEventListener("click", e => { if (e.target === overlay) close(); });
+  x.addEventListener("click", close);
+  x.focus();
 }
 function showEmpty(text) {
   const d = document.createElement("div"); d.className = "wall-empty"; d.textContent = text; board.replaceChildren(d);
