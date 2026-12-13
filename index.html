@@ -88,13 +88,17 @@
           <label for="wall-name">YOUR NAME</label>
           <input type="text" id="wall-name" name="name" maxlength="40" required placeholder="Type your name">
           <div style="height:16px"></div>
-          <span class="wall-colors-label">NOTE COLOR</span>
+                    <span class="wall-colors-label">NOTE COLOR: <em id="wall-color-name">Yellow</em></span>
           <div class="wall-dots">
-            <button type="button" class="wall-dot" data-color="y" aria-label="Yellow" aria-pressed="true" style="background:#f4d56b"></button>
-            <button type="button" class="wall-dot" data-color="p" aria-label="Pink" aria-pressed="false" style="background:#f0a9a0"></button>
-            <button type="button" class="wall-dot" data-color="g" aria-label="Green" aria-pressed="false" style="background:#b8d9a0"></button>
-            <button type="button" class="wall-dot" data-color="b" aria-label="Blue" aria-pressed="false" style="background:#a9cbe0"></button>
-            <button type="button" class="wall-dot" data-color="o" aria-label="Orange" aria-pressed="false" style="background:#f2b878"></button>
+            <button type="button" class="wall-dot" data-color="y" data-name="Yellow" title="Yellow" aria-label="Yellow" aria-pressed="true" style="background:#f4d56b"></button>
+            <button type="button" class="wall-dot" data-color="p" data-name="Coral" title="Coral" aria-label="Coral" aria-pressed="false" style="background:#f0a9a0"></button>
+            <button type="button" class="wall-dot" data-color="r" data-name="Rose" title="Rose" aria-label="Rose" aria-pressed="false" style="background:#e5a0c0"></button>
+            <button type="button" class="wall-dot" data-color="o" data-name="Orange" title="Orange" aria-label="Orange" aria-pressed="false" style="background:#f2b878"></button>
+            <button type="button" class="wall-dot" data-color="g" data-name="Green" title="Green" aria-label="Green" aria-pressed="false" style="background:#b8d9a0"></button>
+            <button type="button" class="wall-dot" data-color="m" data-name="Mint" title="Mint" aria-label="Mint" aria-pressed="false" style="background:#a8dcd1"></button>
+            <button type="button" class="wall-dot" data-color="b" data-name="Blue" title="Blue" aria-label="Blue" aria-pressed="false" style="background:#a9cbe0"></button>
+            <button type="button" class="wall-dot" data-color="l" data-name="Lavender" title="Lavender" aria-label="Lavender" aria-pressed="false" style="background:#cdb8e8"></button>
+            <button type="button" class="wall-dot" data-color="c" data-name="Cream" title="Cream" aria-label="Cream" aria-pressed="false" style="background:#f1eee7"></button>
           </div>
         </div>
         <div>
