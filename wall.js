@@ -11,7 +11,7 @@ const firebaseConfig = {
 };
 
 const MAX_NAME = 40, MAX_MSG = 500, COOLDOWN_MS = 0;
-const COLORS = ["y", "p", "g", "b", "o"];
+const COLORS = ["y", "p", "r", "o", "g", "m", "b", "l", "c"];
 const board = document.getElementById("wall-board");
 const form = document.getElementById("wall-form");
 const status = document.getElementById("wall-status");
@@ -23,6 +23,7 @@ function init() {
   let color = "y";
   document.querySelectorAll(".wall-dot").forEach(dot => dot.addEventListener("click", () => {
     color = dot.dataset.color;
+        document.getElementById("wall-color-name").textContent = dot.dataset.name;
     document.querySelectorAll(".wall-dot").forEach(d => d.setAttribute("aria-pressed", String(d === dot)));
   }));
   msgBox.addEventListener("input", () => { count.textContent = `${msgBox.value.length} / ${MAX_MSG}`; });
