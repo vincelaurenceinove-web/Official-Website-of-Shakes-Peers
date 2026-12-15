@@ -181,6 +181,63 @@
   </div>
 </footer>
 
+  <!-- SHAKES PEERS MUSIC PLAYER -->
+<div class="music-player" id="music-player">
+  <audio id="music-audio" preload="metadata">
+    <source src="assets/music/shakes-peers-theme.mp3" type="audio/mpeg">
+    Your browser does not support audio playback.
+  </audio>
+
+  <div class="music-artwork">
+    <img
+      src="assets/music/album-cover.jpg"
+      alt="Shakes Peers album artwork"
+      id="music-cover"
+    >
+  </div>
+
+  <div class="music-details">
+    <span class="music-label">NOW PLAYING</span>
+    <div class="music-title" id="music-title">Shakes Peers Theme</div>
+    <div class="music-artist" id="music-artist">Shakes Peers</div>
+
+    <div class="music-progress-area">
+      <input
+        type="range"
+        id="music-progress"
+        class="music-progress"
+        value="0"
+        min="0"
+        max="100"
+        step="0.1"
+        aria-label="Music progress"
+      >
+
+      <div class="music-time">
+        <span id="music-current-time">0:00</span>
+        <span id="music-duration">0:00</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="music-controls">
+    <button id="music-play" class="music-control" aria-label="Play music" title="Play">
+      <svg id="music-play-icon" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M8 5v14l11-7z"></path>
+      </svg>
+    </button>
+
+    <button id="music-mute" class="music-control music-mute" aria-label="Mute music" title="Mute">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M11 5 6 9H3v6h3l5 4V5z"></path>
+        <path d="M15.5 8.5a5 5 0 0 1 0 7"></path>
+        <path d="M19 5a10 10 0 0 1 0 14"></path>
+      </svg>
+    </button>
+  </div>
+</div>
+<!-- END MUSIC PLAYER -->
+
   <div class="lightbox" id="lightbox" aria-hidden="true">
     <button class="lightbox-close" aria-label="Close image">×</button>
     <button class="lightbox-prev" aria-label="Previous image">‹</button>
