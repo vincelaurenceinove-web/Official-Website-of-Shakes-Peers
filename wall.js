@@ -61,8 +61,12 @@ function init() {
 
   form.addEventListener("submit", async e => {
     e.preventDefault();
-    if (form.website.value) return;
-    const name = form.name.value.trim().slice(0, MAX_NAME);
+    const websiteInput = form.elements.namedItem("website");
+    const nameInput = form.elements.namedItem("name");
+    
+    if (websiteInput?.value) return;
+    
+    const name = nameInput.value.trim().slice(0, MAX_NAME);
     const message = msgBox.value.trim().slice(0, MAX_MSG);
     if (!name || !message) return say("Please add your name and a message.");
     const last = Number(safeGet("wallLastPost") || 0);
@@ -74,8 +78,12 @@ function init() {
       safeSet("wallLastPost", String(Date.now()));
       form.reset(); count.textContent = `0 / ${MAX_MSG}`; say("Your note is on the wall. Thank you!");
     } catch (err) {
-      say("Sorry, your note could not be posted. Please try again.");
-    }
+  console.error("Firestore posting error:", err);
+
+  say(
+    `Posting failed: ${err.code || "unknown"} - ${err.message || "Please try again."}`
+  );
+}
     btn.disabled = false;
   });
 }
