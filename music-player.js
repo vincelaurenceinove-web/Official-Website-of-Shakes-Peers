@@ -159,3 +159,32 @@ document.addEventListener("DOMContentLoaded", () => {
   updateMuteButton();
   updateProgress();
 });
+
+/* ========================================
+   MUSIC PLAYER — small round button / expand
+======================================== */
+document.addEventListener("DOMContentLoaded", () => {
+  const player = document.getElementById("music-player");
+  if (!player) return;
+
+  const openBtn = document.createElement("button");
+  openBtn.type = "button";
+  openBtn.className = "music-open";
+  openBtn.setAttribute("aria-label", "Open music player");
+  openBtn.title = "Music";
+  openBtn.innerHTML =
+    '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v10.55A4 4 0 1 0 14 17V7h4V3h-6z"></path></svg>';
+
+  const closeBtn = document.createElement("button");
+  closeBtn.type = "button";
+  closeBtn.className = "music-close";
+  closeBtn.setAttribute("aria-label", "Minimize music player");
+  closeBtn.title = "Minimize";
+  closeBtn.innerHTML = "&times;";
+
+  player.appendChild(openBtn);
+  player.appendChild(closeBtn);
+
+  openBtn.addEventListener("click", () => player.classList.add("is-expanded"));
+  closeBtn.addEventListener("click", () => player.classList.remove("is-expanded"));
+});
