@@ -128,6 +128,7 @@ const members = {
     // { name: "Member Name", role: "Shakes Peers", image: "assets/members/member-name.jpg", bio: "Write a short introduction here." }
     {
       name: "Sally Famanila",
+      role: "President & Founder",
       image: "assets/member-1.jpg",
       bio: "Utak ng grupo"
     },
@@ -138,6 +139,7 @@ const members = {
     },
     {
       name: "Angel Nanta",
+      role: "Venue Coordinator",
       image: "assets/member-3.jpg",
       bio: "Disney Princess."
     },
@@ -214,6 +216,7 @@ const members = {
     },
     {
       name: "Jheng Inovejas",
+      role: "Treasurer",
       image: "assets/member-18.jpg",
       bio: "Sweet at kind."
     },
@@ -247,11 +250,13 @@ const members = {
     // { name: "Member Name", role: "Shakes Peers Jr.", image: "assets/members/jr-member-name.jpg", bio: "Write a short introduction here." }
     {
       name: "Vince Inovejas",
+      role: "President of Junior Shakes Peers, Video Editor, Audio Operator",
       image: "assets/jr-1.jpg",
       bio: "Junior Shakes Peers President"
     },
     {
       name: "Frinze Estrella",
+      role: "Vice President of Junior Shakes Peers, Video Editor",
       image: "assets/jr-2.jpg",
       bio: "Junior Shakes Peers Vice President"
     },
