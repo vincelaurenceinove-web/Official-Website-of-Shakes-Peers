@@ -389,7 +389,8 @@ function renderMembers(group) {
   grid.innerHTML = list.map((member, index) => `
     <article class="member-card" data-index="${index}" tabindex="0" role="button" aria-label="View ${escapeAttr(member.name)} profile">
                   <div class="member-photo">${member.image ? `<img src="${escapeAttr(member.image)}" alt="${escapeAttr(member.name)}" loading="lazy">` : `<div class="photo-placeholder">${escapeHTML(initials(member.name))}</div>`}</div>
-      ${member.awards ? `<span class="award-badge" aria-hidden="true">🏆</span>` : ""}
+                  ${member.role ? `<span class="member-role">${escapeHTML(member.role)}</span>` : ""}
+                  ${member.awards ? `<span class="award-badge" aria-hidden="true">🏆</span>` : ""}
     </article>`).join("");
   grid.querySelectorAll(".member-card").forEach(card => {
     const open = () => openProfile(list[Number(card.dataset.index)]);
@@ -437,7 +438,7 @@ function openProfile(member) {
     : `<div class="profile-placeholder">${escapeHTML(initials(member.name))}</div>`;
   document.getElementById("profile-content").innerHTML = `
     <div class="profile-panel">${image}<div class="profile-details">
-      <p class="eyebrow">A MEMBER OF THE FAMILY</p><h2>${escapeHTML(member.name)}</h2>
+      <p class="eyebrow">${escapeHTML(member.role || "A MEMBER OF THE FAMILY")}</p><h2>${escapeHTML(member.name)}</h2>
       ${(member.awards || []).map(award => `<p class="gold">🏆 ${escapeHTML(award)}</p>`).join("")}
       <p>${escapeHTML(member.bio || "A valued part of the Shakes Peers family. Add a personal introduction in script.js.")}</p>
     </div></div>`;
