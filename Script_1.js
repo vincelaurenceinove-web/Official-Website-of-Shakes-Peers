@@ -250,13 +250,13 @@ const members = {
     // { name: "Member Name", role: "Shakes Peers Jr.", image: "assets/members/jr-member-name.jpg", bio: "Write a short introduction here." }
     {
       name: "Vince Inovejas",
-      role: "President of Junior Shakes Peers, Video Editor, Audio Operator",
+      role: "Junior Shakes Peers President",
       image: "assets/jr-1.jpg",
       bio: "Junior Shakes Peers President"
     },
     {
       name: "Frinze Estrella",
-      role: "Vice President of Junior Shakes Peers, Video Editor",
+      role: "Junior Shakes Peers Vice President",
       image: "assets/jr-2.jpg",
       bio: "Junior Shakes Peers Vice President"
     },
