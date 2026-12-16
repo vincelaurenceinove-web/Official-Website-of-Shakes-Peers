@@ -429,3 +429,14 @@ html.snow-on footer{background:rgba(5,5,5,.55)}
     transition: none;
   }
 }
+
+/* Keep the footer clear of the music player */
+footer {
+  padding-bottom: 165px;
+}
+
+@media (max-width: 560px) {
+  footer {
+    padding-bottom: 190px;
+  }
+}
