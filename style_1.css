@@ -513,3 +513,71 @@ footer {
   .music-player:not(.is-expanded) { width: 44px; height: 44px; }
 }
 footer { padding-bottom: 80px; }
+
+/* ===== Aesthetic footer ===== */
+footer.sp-footer {
+  display: block;
+  position: relative;
+  padding: 70px 7% 30px;
+  background: #050505;
+  border-top: 0;
+  text-align: center;
+  overflow: hidden;
+}
+footer.sp-footer::before {
+  content: "";
+  position: absolute; top: 0; left: 50%; transform: translateX(-50%);
+  width: min(560px, 80%); height: 1px;
+  background: linear-gradient(90deg, transparent, #c9a85d, transparent);
+}
+.sp-footer-glow {
+  position: absolute; top: -140px; left: 50%; transform: translateX(-50%);
+  width: 520px; height: 260px; pointer-events: none;
+  background: radial-gradient(ellipse at center, rgba(201,168,93,.14), transparent 70%);
+}
+.sp-footer-inner { position: relative; max-width: 900px; margin: 0 auto; }
+.sp-footer-brand img {
+  width: 92px; height: 92px; object-fit: contain; display: block; margin: 0 auto;
+  filter: drop-shadow(0 6px 22px rgba(201,168,93,.25));
+  transition: transform .4s ease;
+}
+.sp-footer-brand:hover img { transform: scale(1.06); }
+.sp-footer-name {
+  margin-top: 20px; font-size: 14px; letter-spacing: 6px; font-weight: 300; color: #f5f1e8;
+}
+.sp-footer-name b { font-weight: 700; }
+.sp-footer-tagline {
+  margin: 14px 0 0; font: italic 400 clamp(24px, 3.4vw, 32px)/1.2 "Cormorant Garamond", serif; color: #c9a85d;
+}
+.sp-footer-nav {
+  display: flex; flex-wrap: wrap; justify-content: center; gap: 10px 34px; margin-top: 34px;
+}
+.sp-footer-nav a {
+  font-size: 10px; letter-spacing: 2px; text-transform: uppercase; color: #a39d91;
+  padding-bottom: 4px; border-bottom: 1px solid transparent; transition: color .25s, border-color .25s;
+}
+.sp-footer-nav a:hover { color: #c9a85d; border-color: #c9a85d; }
+.sp-footer-divider {
+  display: flex; align-items: center; gap: 16px; margin: 40px auto 22px; max-width: 520px; color: #c9a85d; font-size: 11px;
+}
+.sp-footer-divider::before, .sp-footer-divider::after {
+  content: ""; flex: 1; height: 1px; background: linear-gradient(90deg, transparent, #806b3d55);
+}
+.sp-footer-divider::after { transform: scaleX(-1); }
+.sp-footer-bottom {
+  display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px;
+  font-size: 9px; letter-spacing: 1.6px; color: #777064; text-align: left;
+}
+.sp-footer-bottom span { margin: 0; padding: 0; border: 0; font-size: 9px; color: #777064; }
+.sp-footer-bottom span:last-child { text-align: right; }
+.sp-footer-bottom i { font-style: normal; color: #c9556d; }
+html.snow-on footer.sp-footer { background: rgba(5,5,5,.55); }
+
+@media (max-width: 560px) {
+  footer.sp-footer { padding: 55px 6% 26px; }
+  .sp-footer-brand img { width: 78px; height: 78px; }
+  .sp-footer-nav { gap: 10px 22px; }
+  .sp-footer-bottom { flex-direction: column; align-items: center; text-align: center; }
+  .sp-footer-bottom span:last-child { text-align: center; }
+}
+
