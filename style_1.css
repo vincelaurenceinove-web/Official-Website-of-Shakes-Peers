@@ -460,3 +460,56 @@ footer {
     bottom: 10px;
   }
 }
+
+/* ===== Music player: small round button -> compact card ===== */
+#snow-toggle { display: none !important; }
+
+.music-player {
+  left: auto;
+  right: 18px;
+  bottom: 18px;
+  width: 300px;
+  min-height: 0;
+  padding: 11px 14px 11px 11px;
+  gap: 11px;
+  grid-template-columns: 50px minmax(0, 1fr) auto;
+  border-radius: 14px;
+  overflow: hidden;
+  transition: width .35s ease, height .35s ease, border-radius .35s ease,
+              border-color .3s ease, background .3s ease, box-shadow .3s ease;
+}
+.music-player .music-artwork { width: 50px; height: 50px; }
+.music-player .music-title { font-size: 16px; }
+.music-player .music-artist { font-size: 12px; }
+.music-player .music-label { font-size: 8px; }
+.music-player .music-control { width: 30px; height: 30px; padding: 6px; }
+
+/* the round open button and the small close button */
+.music-open, .music-close {
+  border: 0; background: none; color: #c9a85d; cursor: pointer; padding: 0;
+}
+.music-open { display: none; position: absolute; inset: 0; width: 100%; height: 100%; place-items: center; }
+.music-open svg { width: 22px; height: 22px; fill: currentColor; }
+.music-close { position: absolute; top: 4px; right: 8px; font-size: 18px; line-height: 1; opacity: .7; z-index: 2; }
+.music-close:hover { opacity: 1; }
+
+/* collapsed (default): a small circle */
+.music-player:not(.is-expanded) {
+  width: 48px; height: 48px; padding: 0; gap: 0;
+  display: block; border-radius: 50%;
+}
+.music-player:not(.is-expanded) > *:not(.music-open):not(audio) { display: none; }
+.music-player:not(.is-expanded) .music-open { display: grid; }
+.music-player.is-playing:not(.is-expanded) .music-open { animation: musicPulse 2s ease-in-out infinite; }
+.music-player.is-expanded .music-open { display: none; }
+@keyframes musicPulse { 0%,100% { box-shadow: 0 0 0 0 rgba(201,168,93,.45); border-radius: 50%; } 50% { box-shadow: 0 0 0 9px rgba(201,168,93,0); } }
+
+@media (max-width: 560px) {
+  .music-player { right: 10px; bottom: 10px; left: auto; width: min(270px, calc(100vw - 20px)); grid-template-columns: 44px minmax(0, 1fr) auto; gap: 9px; padding: 9px 12px 9px 9px; }
+  .music-player .music-artwork { width: 44px; height: 44px; }
+  .music-player .music-title { font-size: 14px; }
+  .music-player .music-artist { font-size: 11px; }
+  .music-player .music-control { width: 28px; height: 28px; padding: 5px; }
+  .music-player:not(.is-expanded) { width: 44px; height: 44px; }
+}
+footer { padding-bottom: 80px; }
