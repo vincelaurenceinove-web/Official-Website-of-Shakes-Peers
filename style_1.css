@@ -440,3 +440,23 @@ footer {
     padding-bottom: 190px;
   }
 }
+
+/* Hide the snow button (snow still falls automatically Sep–Dec) */
+#snow-toggle {
+  display: none !important;
+}
+
+/* Music player moves to the bottom-right corner */
+.music-player {
+  left: auto;
+  right: 22px;
+  bottom: 22px;
+}
+
+@media (max-width: 560px) {
+  .music-player {
+    left: auto;
+    right: 10px;
+    bottom: 10px;
+  }
+}
