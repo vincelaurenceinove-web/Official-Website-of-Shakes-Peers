@@ -440,7 +440,7 @@ function openProfile(member) {
     <div class="profile-panel">${image}<div class="profile-details">
       <p class="eyebrow">${escapeHTML(member.role || "A MEMBER OF THE FAMILY")}</p><h2>${escapeHTML(member.name)}</h2>
       ${(member.awards || []).map(award => `<p class="gold">🏆 ${escapeHTML(award)}</p>`).join("")}
-      <p>${escapeHTML(member.bio || "A valued part of the Shakes Peers family. Add a personal introduction in script.js.")}</p>
+      <p>${escapeHTML(member.bio || "A valued part of the Shakes Peers family.")}</p>
     </div></div>`;
   const modal = document.getElementById("profile-modal");
   modal.classList.add("open");
